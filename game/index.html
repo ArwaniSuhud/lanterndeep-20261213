@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterndeep — a roguelike deckbuilder of the drowned light</title>
+<meta name="description" content="Lanterndeep: keep the last lantern lit. A complete roguelike deckbuilder — branching map, intent-reading combat, card rewards, relics, shops, rests and a boss at the bottom of the sea.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true">
+  <div class="godray ray-a"></div>
+  <div class="godray ray-b"></div>
+  <div class="godray ray-c"></div>
+  <div id="plankton"></div>
+  <div class="seabed"></div>
+</div>
+
+<main id="stage">
+  <header id="topbar">
+    <div class="brand"><span class="brand-lamp" id="brand-lamp"></span><span class="brand-name">LANTERNDEEP</span></div>
+    <div id="run-stats" class="run-stats"></div>
+    <div class="top-actions">
+      <button id="btn-deck" class="chip-btn" type="button" title="View your deck (D)">Deck <b id="deck-count">0</b></button>
+      <button id="btn-map" class="chip-btn" type="button" title="View the map (M)">Map</button>
+      <button id="btn-sound" class="chip-btn" type="button" title="Toggle sound">Sound on</button>
+      <button id="btn-help" class="chip-btn" type="button" title="How to play (H)">?</button>
+    </div>
+  </header>
+
+  <section id="screen" aria-live="polite"></section>
+
+  <div id="toast" role="status"></div>
+  <div id="overlay" class="hidden"></div>
+</main>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
